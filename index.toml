@@ -1720,10 +1720,6 @@ hash = "40264d6edb95b7ac31cf506856a9b145d6a4ce159abddd9cd217f1cb73c5432a"
 metafile = true
 
 [[files]]
-file = "server stuff.txt"
-hash = "6b89426e7c46f4d9fbee6afd9a55a8cb7d7f945aca0f79f733a059c903a9d896"
-
-[[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "b790042d00dc47d31f8c6fb6aa5d55f118985091749de8eb9a43364713488e23"
 metafile = true
