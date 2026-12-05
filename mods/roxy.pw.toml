@@ -1,13 +1,13 @@
 name = "Roxy"
-filename = "roxy-1.21.1-NeoForge-0.4.0.jar"
+filename = "roxy-1.21.1-NeoForge-0.4.2.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ap78bKTp/versions/cDmwpuYr/roxy-1.21.1-NeoForge-0.4.0.jar"
+url = "https://cdn.modrinth.com/data/Ap78bKTp/versions/JJlkgYxJ/roxy-1.21.1-NeoForge-0.4.2.1.jar"
 hash-format = "sha256"
-hash = "d68ed8e8401d5bf46bc8be02ee8abb7bbea7e45978be99398846f781173b90e9"
+hash = "ae556af241a5f330aa3a486890474028571bebf6017b8fc85f6b50baf3ca3e5b"
 
 [update]
 [update.modrinth]
 mod-id = "Ap78bKTp"
-version = "cDmwpuYr"
+version = "JJlkgYxJ"

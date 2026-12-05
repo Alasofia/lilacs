@@ -1,0 +1,13 @@
+name = "Disconnect Packet Fix"
+filename = "disconnect-packet-fix-neoforge-2.0.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/rd9rKuJT/versions/yjTKEIL5/disconnect-packet-fix-neoforge-2.0.1.jar"
+hash-format = "sha256"
+hash = "6254f47c73249108706860505f8261b0273aafdc53fe8008aadfca162f0cfd3b"
+
+[update]
+[update.modrinth]
+mod-id = "rd9rKuJT"
+version = "yjTKEIL5"

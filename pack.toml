@@ -1,16 +1,16 @@
 name = "lilacs"
 author = "alas"
-version = "0.6.0"
+version = "0.7.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3bb734453ef2f659d698a58406771a91a4b9654cf4826e9540f2fded24becc45"
+hash = "f9afe894dce80e1c73060792a64e04854bf677b93579c3481767bd845bceb954"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.257"
+neoforge = "21.1.268"
 
 [options]
 acceptable-game-versions = []

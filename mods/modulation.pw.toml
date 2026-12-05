@@ -1,13 +1,13 @@
 name = "Modulation"
-filename = "modulation-neoforge-1.21.1-3.6.3.jar"
+filename = "modulation-4.0.6+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ItRzabx0/versions/hhHBAJKr/modulation-neoforge-1.21.1-3.6.3.jar"
+url = "https://cdn.modrinth.com/data/ItRzabx0/versions/2gdYSVNY/modulation-4.0.6%2B1.21.1-neoforge.jar"
 hash-format = "sha256"
-hash = "c77d82a396a459a14e7efa56955c05298427312274d5356b3c8018dedeaaa299"
+hash = "febde0597e32a70f08f00b9a66b0b04f0f9c06fc8caf703e3ce1674f396819d6"
 
 [update]
 [update.modrinth]
 mod-id = "ItRzabx0"
-version = "hhHBAJKr"
+version = "2gdYSVNY"

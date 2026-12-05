@@ -1,13 +1,13 @@
 name = "Fzzy Config"
-filename = "fzzy_config-0.7.7+1.21+neoforge.jar"
+filename = "fzzy_config-0.7.7+fix1+1.21+neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hYykXjDp/versions/uG7oHgw6/fzzy_config-0.7.7%2B1.21%2Bneoforge.jar"
+url = "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar"
 hash-format = "sha256"
-hash = "26af871cacd134ce52610384bbdd362a018707444eb2d498e4833063f378cf85"
+hash = "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5"
 
 [update]
 [update.modrinth]
 mod-id = "hYykXjDp"
-version = "uG7oHgw6"
+version = "jRuOkBAG"

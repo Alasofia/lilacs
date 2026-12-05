@@ -4,6 +4,29 @@ The format is based on Keep a Changelog,
 and this project adheres to Semantic Versioning.
 
 
+## [0.7.1-beta] - December 5th 2026
+### Added
+- [Disconnect Packet Fix](https://modrinth.com/mod/disconnect-packet-fix)
+- [Ziplines Rezipped](https://modrinth.com/mod/ziplines-rezipped)
+- [Reconnectible Chains](https://modrinth.com/mod/reconnectible-chains)
+- [Bow Infinity Fix](https://modrinth.com/mod/bow-infinity-fix)
+- [Loot Journal](https://modrinth.com/mod/loot-journal)
+- [Fabric Language Kotlin](https://modrinth.com/mod/kotlin-lang-forge)
+- [Offgrid](https://modrinth.com/mod/offgrid)
+- [Natural Sizes](https://modrinth.com/mod/natural-sizes)
+- [LeashAll](https://modrinth.com/mod/leashall)
+
+### Removed
+- WindLink
+- Plunder Engine
+- Cosmetic Armor?
+- Pickup Notifications
+- Anvil Never Too Expensive (redundant)
+
+### Changes
+- Configured Loot Journal
+- Added Satchels Retexture to Paxi config
+
 ## [0.6.0-beta] - October 31st 2026
 ### Added
 - [Vercte's Satchels](https://modrinth.com/mod/vercte-satchels)

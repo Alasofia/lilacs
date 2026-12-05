@@ -3,11 +3,11 @@ filename = "voxy-server-side-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/84zcagOb/versions/OUZhFmXt/voxy-server-side-neoforge.jar"
+url = "https://cdn.modrinth.com/data/84zcagOb/versions/pjhowbMS/voxy-server-side-neoforge.jar"
 hash-format = "sha256"
-hash = "1219070831cefae8cfe1322c8a1e6658afd57866e8380eb83c300a917d300db5"
+hash = "c09d4a946beee20479234c0ce9a6695608e8861fc33460a54da18fe7ba1f17c5"
 
 [update]
 [update.modrinth]
 mod-id = "84zcagOb"
-version = "OUZhFmXt"
+version = "pjhowbMS"

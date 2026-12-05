@@ -1,13 +1,13 @@
 name = "Cubes Without Borders"
-filename = "cwb-neoforge-3.0.0+mc1.21.jar"
+filename = "cwb-5.0.0+1.21.0.neoforge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ETlrkaYF/versions/epixUL1j/cwb-neoforge-3.0.0%2Bmc1.21.jar"
+url = "https://cdn.modrinth.com/data/ETlrkaYF/versions/fmf8ZA2N/cwb-5.0.0%2B1.21.0.neoforge.jar"
 hash-format = "sha256"
-hash = "be7144647bc160858e659f6793fcce993914443b9256c2df0369b1c616a2a5d4"
+hash = "6c687b0415202f054724576cc64e6618cff784f0eb8d98a480286f3de37b7557"
 
 [update]
 [update.modrinth]
 mod-id = "ETlrkaYF"
-version = "epixUL1j"
+version = "fmf8ZA2N"

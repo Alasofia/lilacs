@@ -1,3 +1,4 @@
 # Exclude README and TODO
 /README.md
+/CHANGELOG.md
 /TODO.md

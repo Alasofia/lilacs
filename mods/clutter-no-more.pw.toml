@@ -1,13 +1,13 @@
 name = "Clutter No More"
-filename = "clutternomore-neoforge-3.0.1+1.21.1.jar"
+filename = "clutternomore-neoforge-3.1.1+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ewyjbmG4/versions/ZiZp1Blv/clutternomore-neoforge-3.0.1%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/ewyjbmG4/versions/MYnjRwPQ/clutternomore-neoforge-3.1.1%2B1.21.1.jar"
 hash-format = "sha256"
-hash = "ef43d78546fec3fb9d75844cdf2bbee650de7ebd3640b53a4ccb49e46a1b02da"
+hash = "23741787d991098aa385ed48778d9281023e845263c44de24ac8c708ce314fbc"
 
 [update]
 [update.modrinth]
 mod-id = "ewyjbmG4"
-version = "ZiZp1Blv"
+version = "MYnjRwPQ"

@@ -1,0 +1,13 @@
+name = "Natural Sizes"
+filename = "naturalsizes-1.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aGGh86tA/versions/wLfKAQM6/naturalsizes-1.2-neoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "5705be92aadf89e8b21bea0f333bdbe33a7ce67b6a2f48cc74f704cbff8f13f7"
+
+[update]
+[update.modrinth]
+mod-id = "aGGh86tA"
+version = "wLfKAQM6"

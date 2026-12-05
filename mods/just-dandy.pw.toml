@@ -1,13 +1,13 @@
 name = "Just Dandy"
-filename = "just_dandy-1.21.1-3.0.4.jar"
+filename = "just_dandy-1.21.1-3.0.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6xf9nu0K/versions/YO49n2gC/just_dandy-1.21.1-3.0.4.jar"
+url = "https://cdn.modrinth.com/data/6xf9nu0K/versions/ymjQWsoG/just_dandy-1.21.1-3.0.5.jar"
 hash-format = "sha256"
-hash = "d088072812bbc66e4af8b1090bbebdf725afb1d76a40371f34ea72118c5c073f"
+hash = "bfe4138298af7849c99156dad7488fedbd92b113e43b2079618f056746d22049"
 
 [update]
 [update.modrinth]
 mod-id = "6xf9nu0K"
-version = "YO49n2gC"
+version = "ymjQWsoG"

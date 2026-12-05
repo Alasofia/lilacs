@@ -1,13 +1,13 @@
 name = "Data Anchor"
-filename = "Data_Anchor-neoforge-1.21.1-2.0.0.17.jar"
+filename = "Data_Anchor-neoforge-1.21.1-2.0.0.18.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/z2XEADmE/versions/Q3J2iejk/Data_Anchor-neoforge-1.21.1-2.0.0.17.jar"
+url = "https://cdn.modrinth.com/data/z2XEADmE/versions/WwTx4TaQ/Data_Anchor-neoforge-1.21.1-2.0.0.18.jar"
 hash-format = "sha256"
-hash = "b42c84c05891ef9f75ce55d4fcea64442e5a0d5f65b5c8a34c3af98645575707"
+hash = "53828cb3371672e7306795f9c5b640fd37ff79067ce715f2922b5a01530bc5cb"
 
 [update]
 [update.modrinth]
 mod-id = "z2XEADmE"
-version = "Q3J2iejk"
+version = "WwTx4TaQ"

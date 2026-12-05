@@ -1,13 +1,13 @@
 name = "Snow! Real Magic! ⛄"
-filename = "SnowRealMagic-1.21.1-NeoForge-12.2.3.jar"
+filename = "SnowRealMagic-1.21.1-NeoForge-12.2.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/iJNje1E8/versions/XXjs6tNa/SnowRealMagic-1.21.1-NeoForge-12.2.3.jar"
+url = "https://cdn.modrinth.com/data/iJNje1E8/versions/ovvhJCXR/SnowRealMagic-1.21.1-NeoForge-12.2.5.jar"
 hash-format = "sha256"
-hash = "7077cd92e2e6402bedaea25350d077cf77107b00917151eb65cb25ffa994ad72"
+hash = "038e33080f08cca1ee5b7c0ccc37d4bbae2285939ab04a4daf0610bfa90442c8"
 
 [update]
 [update.modrinth]
 mod-id = "iJNje1E8"
-version = "XXjs6tNa"
+version = "ovvhJCXR"

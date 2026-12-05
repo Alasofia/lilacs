@@ -1,13 +1,13 @@
 name = "Reliable Advancements"
-filename = "reliable_advancements-6.3.0+1.21.1-neoforge.jar"
+filename = "reliable_advancements-6.3.3+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/xVwaUG1g/versions/yE5ZGOzA/reliable_advancements-6.3.0%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/xVwaUG1g/versions/EBkeyrYU/reliable_advancements-6.3.3%2B1.21.1-neoforge.jar"
 hash-format = "sha256"
-hash = "841b252a2313529ad55ea093d7147caa363a4fc87cf5bafbc8e54dcd883e2c80"
+hash = "149e6c183c3ad81ada9f6328822b3bef3a29f40f78aeeb844473700a753b82f3"
 
 [update]
 [update.modrinth]
 mod-id = "xVwaUG1g"
-version = "yE5ZGOzA"
+version = "EBkeyrYU"
