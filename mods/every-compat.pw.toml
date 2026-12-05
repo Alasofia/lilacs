@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/eiktJyw1/versions/vUy0myYU/everycomp-1.21-2.11.56-neoforge.jar"
-hash-format = "sha512"
-hash = "aec664b4298fbe97cb20b2295cf461158d2ee21c87344d0bf85ee12d9e5bdb68dc7cb4296774b9a736c80cf5e6b231a7e14921661baa7edd92372265bb44e6f9"
+hash-format = "sha256"
+hash = "8ba184db8f32387e07eb53d83b5b4739b162c3afc6ce1ec203e9f56836c3f61d"
 
 [update]
 [update.modrinth]

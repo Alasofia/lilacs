@@ -1,0 +1,13 @@
+name = "SWAY API"
+filename = "sway-2.4.5-neoforge+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Gj6Yce3v/versions/uGTq42kW/sway-2.4.5-neoforge%2B1.21.1.jar"
+hash-format = "sha256"
+hash = "85abe3b308c0d7d9b27e6274cc5ded55879d884298aeac5947d07d1cfe95581c"
+
+[update]
+[update.modrinth]
+mod-id = "Gj6Yce3v"
+version = "uGTq42kW"

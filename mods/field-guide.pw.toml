@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/72RRCWM6/versions/bc7pQCn1/fieldguide-1.23.0%2B1.21.1-neoforge.jar"
-hash-format = "sha512"
-hash = "13ba6e1c8d9a108b7772e8c886410a0ba90aa1ac917cb970abc0e368aa764787a32ec0b8526380545964daf2dc84746083b06824dc753fb3571cfc08343b7e45"
+hash-format = "sha256"
+hash = "e687212a1a60a694662962c009b7b9c773f35383aa8dd52c22db7af2465cf887"
 
 [update]
 [update.modrinth]

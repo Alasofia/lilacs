@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/xVwaUG1g/versions/EBkeyrYU/reliable_advancements-6.3.3%2B1.21.1-neoforge.jar"
-hash-format = "sha512"
-hash = "9fd01912128f70c458db7145dac056a0deeb60b71f179ba412084003955e0b2d4a24712c4688ed9f08219c77a404b864a02d30582444d6b99de3ca9f28ffbddb"
+hash-format = "sha256"
+hash = "149e6c183c3ad81ada9f6328822b3bef3a29f40f78aeeb844473700a753b82f3"
 
 [update]
 [update.modrinth]

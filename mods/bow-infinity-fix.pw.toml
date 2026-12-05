@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/BFENfScW/versions/sxYEU4oi/bowinfinityfix-1.21-neo-3.1.1.jar"
-hash-format = "sha512"
-hash = "b8c4cefd38c25d2984bfe64bfbeb3c83617ef36443db8e49cebf12bd649140c2a4bcf8d252fde90ed13d829cd344d501f72b495e7534c032861eab19cd47de4c"
+hash-format = "sha256"
+hash = "27bce1f3a7d88887e05f8bfcfc17d523a8cc85b1001efca62577a8fa37e366ca"
 
 [update]
 [update.modrinth]

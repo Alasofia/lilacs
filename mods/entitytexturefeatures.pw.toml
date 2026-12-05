@@ -4,8 +4,8 @@ side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/1DVPB3a4/entity_texture_features-7.2.7-1.21-neoforge.jar"
-hash-format = "sha512"
-hash = "eca787ad7c15819f9cb14e29a3748b49d0d2a6af01e3a18295293ccacac636090bf71d6756ac640b81f5079f21814e306493f6b94be35e6b8cef198363ecb337"
+hash-format = "sha256"
+hash = "6e4b1870d59ef6e337961c12a93760b05900e1e51c97def7953a4c5a551153ee"
 
 [update]
 [update.modrinth]

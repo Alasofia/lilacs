@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/ItRzabx0/versions/2gdYSVNY/modulation-4.0.6%2B1.21.1-neoforge.jar"
-hash-format = "sha512"
-hash = "a578af137fb24b8d930a0e8208fc6e3b85900bfefdab232da77a2d23e5019e95b00fc52512b2a9e14fec29bafdaedab051dc6e11e3c33c17542f6748950201ef"
+hash-format = "sha256"
+hash = "febde0597e32a70f08f00b9a66b0b04f0f9c06fc8caf703e3ce1674f396819d6"
 
 [update]
 [update.modrinth]

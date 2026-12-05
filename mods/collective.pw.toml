@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/v2Smf44T/collective-1.21.1-8.79.jar"
-hash-format = "sha512"
-hash = "014f451e904b99e26365205b1a3cb4a65c0cdd81144f8a08e9c8d98f5b775f412add0d7773389291a2e9ee56ca3231e2efe5bef0aef79abfd952e7f9282a1d84"
+hash-format = "sha256"
+hash = "1ed9170a90c875669214b9eab5cad08c2ef093bb30c744dcda0bd04893ff3aca"
 
 [update]
 [update.modrinth]

@@ -1,0 +1,13 @@
+name = "Ziplines: Rezipped!"
+filename = "zipline-1.5.3+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/C1MoWQlb/versions/aoJSybb5/zipline-1.5.3%2B1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "ead0cf64e45a87a55ed78300f5fcf1b47a0dceff8b31657ddd985b851e8487fa"
+
+[update]
+[update.modrinth]
+mod-id = "C1MoWQlb"
+version = "aoJSybb5"

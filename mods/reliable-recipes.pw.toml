@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/Hl4ARA1z/versions/Kr2fGwVB/reliable_recipes-3.8.3%2B1.21.1-neoforge.jar"
-hash-format = "sha512"
-hash = "220173cbef3218264c1089608c21ec1331d7dd51a5a6caf470395da16179a2c315b954b79ce80db1ce6d5bf477d9d9b9eb9f3d825b7325cbb5d7807bb7248532"
+hash-format = "sha256"
+hash = "80cdee4dab48da3964b11d9f103a94892a5c52fad09b9436ccb7af3fd5b94164"
 
 [update]
 [update.modrinth]

@@ -4,8 +4,8 @@ side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/j6yrZogB/versions/CyQaQMXj/smoothgui-neoforge-2.1.0%2Bmc1.21.jar"
-hash-format = "sha512"
-hash = "16f6341bb4fa65773d889a2d4c72c99878f9f250c3e06c2e3b7c9f06bd38d04cefd768378d456f4c9466f9f047586df54edb3db376ef63fbc3c8d612ba0cb6ce"
+hash-format = "sha256"
+hash = "28b3382d71f922e71462fee339ebe795410ccbb5fdc1f182ad3a55916efb9f05"
 
 [update]
 [update.modrinth]

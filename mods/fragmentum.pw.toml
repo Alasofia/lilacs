@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/49C5QgTK/versions/kCXNhuIV/fragmentum-5.4.0%2B1.21.1-neoforge.jar"
-hash-format = "sha512"
-hash = "426b3a7f2085266ae231d7ef81092baabb0409bbf222b9220472dd3ba482840a0850047aabc4b59d20fd65170ec9920559d29df6527d8119ecf02c69cfa78e53"
+hash-format = "sha256"
+hash = "fb7e1b28d54fda52c62df2a7c050e772030d7c75663d1679371deb0a860d3c1f"
 
 [update]
 [update.modrinth]

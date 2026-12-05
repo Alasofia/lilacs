@@ -2,7 +2,7 @@
 ### Additions
 - Reliable Requiem
     - keepinventory but only for hotbar+armor+trinkets (reliable requiem config)
-
+- ViewBoard (0.8)
 
 ### Changes
 - hide field guide notes from emi
@@ -17,6 +17,8 @@
 - Disable Essential even if installed
 - Sugar Cane Bundle shows Bundle description 
 - add umbral flesh to leaves tag ht tree chop
+- configure async logger for client and server
+
 
 ### Removals
 - advancements for removed supplementaries items

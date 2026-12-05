@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/YWGP4Y1d/versions/Cw4mfhCD/chalk-neoforge-1.21.1-2.0.3.jar"
-hash-format = "sha512"
-hash = "3c11b7080d97ed9040797d1d3461b37e118e27aca0c6a179a60d0ec86e8613d4b905bcbb921ef916a985a969d84f014681b63ea77dc5bead508fd5901605d4c5"
+hash-format = "sha256"
+hash = "50cb49876522fb620ea0f0010866f71bff0ff0ec165b32044475fd0bacb5ba29"
 
 [update]
 [update.modrinth]

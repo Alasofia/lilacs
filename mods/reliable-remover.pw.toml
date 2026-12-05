@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/pLxsKvNt/versions/wgpBpDHA/reliable_remover-3.8.4%2B1.21.1-neoforge.jar"
-hash-format = "sha512"
-hash = "37bfb60917e8abed3cb44291b5e5f79ede99ea72e94d9c8ab55f1a87a0aa76f0415d7bc6880078415250fffd1554f758c9fc7effb8c49e28004a86035abf209a"
+hash-format = "sha256"
+hash = "cd1f27d44c46210bb60f48671908f1a01f494d4a043ce5a7e3370bd4e9ece420"
 
 [update]
 [update.modrinth]

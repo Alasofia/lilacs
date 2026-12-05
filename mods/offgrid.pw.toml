@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/vvgTqF0n/versions/HfyFMZ2o/offgrid-neoforge-1.0.5%2B1.21.1.jar"
-hash-format = "sha512"
-hash = "00f7bd00797bdf6a1bbddfd5538dce6ef0c147b7e5783872c9c6403ca793ff1e5a5bd1307b0265e74cd79d26c7f565fc8475a6eef454cbefd95dbd0c6fb1d89b"
+hash-format = "sha256"
+hash = "9d961781582f7224edd3cbad1782a3ec565850c738a055e1859a80a7d59ffdc3"
 
 [update]
 [update.modrinth]

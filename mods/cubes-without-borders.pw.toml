@@ -4,8 +4,8 @@ side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/ETlrkaYF/versions/fmf8ZA2N/cwb-5.0.0%2B1.21.0.neoforge.jar"
-hash-format = "sha512"
-hash = "909b3c8f4351260a3d4e260c5260bf8690a54e6d1b1ea21231b237d6fa5f31554f766aea754b07e97c573894adae5b074b85a1e070fbcc625b4cd15b5986afa5"
+hash-format = "sha256"
+hash = "6c687b0415202f054724576cc64e6618cff784f0eb8d98a480286f3de37b7557"
 
 [update]
 [update.modrinth]

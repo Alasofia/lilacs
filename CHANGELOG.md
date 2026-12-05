@@ -3,15 +3,23 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog,
 and this project adheres to Semantic Versioning.
 
-## Unreleased
+
+## [0.7.1-beta] - December 5th 2026
 ### Added
-- Bow Infinity Fix
-- Loot Journal
-- Fabric Language Kotlin (server dependency)
-- Offgrid
-- Natural Sizes
+- [Disconnect Packet Fix](https://modrinth.com/mod/disconnect-packet-fix)
+- [Ziplines Rezipped](https://modrinth.com/mod/ziplines-rezipped)
+- [Reconnectible Chains](https://modrinth.com/mod/reconnectible-chains)
+- [Bow Infinity Fix](https://modrinth.com/mod/bow-infinity-fix)
+- [Loot Journal](https://modrinth.com/mod/loot-journal)
+- [Fabric Language Kotlin](https://modrinth.com/mod/kotlin-lang-forge)
+- [Offgrid](https://modrinth.com/mod/offgrid)
+- [Natural Sizes](https://modrinth.com/mod/natural-sizes)
+- [LeashAll](https://modrinth.com/mod/leashall)
 
 ### Removed
+- WindLink
+- Plunder Engine
+- Cosmetic Armor?
 - Pickup Notifications
 - Anvil Never Too Expensive (redundant)
 

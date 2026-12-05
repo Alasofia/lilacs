@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/84zcagOb/versions/pjhowbMS/voxy-server-side-neoforge.jar"
-hash-format = "sha512"
-hash = "4bf5afb5e51d309b245eaccb01de7d45014631fd0639772096488d9df261e3f5108c9bba29fd0cf58b0a00896d777d8b185a92648d1bad8bdbd1c11c169c02a0"
+hash-format = "sha256"
+hash = "c09d4a946beee20479234c0ce9a6695608e8861fc33460a54da18fe7ba1f17c5"
 
 [update]
 [update.modrinth]

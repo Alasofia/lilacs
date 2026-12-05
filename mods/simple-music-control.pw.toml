@@ -4,8 +4,8 @@ side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/8AX2hHnX/versions/M5ZoKhCu/simple_music_control-neoforge-1.5.6%2B1.21.1.jar"
-hash-format = "sha512"
-hash = "d3ddfdfe5f34eb75ee4a00f2c2e2df1cf8c5315bb8f0f284347905f5e2973acbb29c61cc426091dfdedfab43670af66519e945cdd78d1d8d3d2da5b0c387ac65"
+hash-format = "sha256"
+hash = "967da61901630717ea11a71b8ea38642515182025643c65c3149aaebfb778107"
 
 [update]
 [update.modrinth]

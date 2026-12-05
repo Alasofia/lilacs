@@ -4,8 +4,8 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar"
-hash-format = "sha512"
-hash = "35a9411d71de86071501f6b42088585a1be6e90b03cafe75d89b53e913a5af9d5cdfa40a098d95908af63237577e58f6263ce4f676deec58aca2de0758eba9dd"
+hash-format = "sha256"
+hash = "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df"
 
 [update]
 [update.modrinth]
