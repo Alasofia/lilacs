@@ -250,7 +250,7 @@ hash = "c09c2af174df10c5d4b29c6ba670b9fc08cc55a49c3abad81f57bf719b5901e9"
 
 [[files]]
 file = "config/modpack_defaults/config/roxy-warning-screen.json"
-hash = "1f274d6abc098939d8a77bb7267eae9cf54f67e8d8fd8663e593a5af9fb57423"
+hash = "5329343b6daee88f19360054f2d225aca02fd2f1ee35409bd86a6640d2460d57"
 
 [[files]]
 file = "config/modpack_defaults/config/sodium-options.json"
