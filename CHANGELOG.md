@@ -3,7 +3,6 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog,
 and this project adheres to Semantic Versioning.
 
-
 ## [0.7.1-beta] - December 5th 2026
 ### Added
 - [Disconnect Packet Fix](https://modrinth.com/mod/disconnect-packet-fix)
@@ -22,6 +21,7 @@ and this project adheres to Semantic Versioning.
 - Cosmetic Armor?
 - Pickup Notifications
 - Anvil Never Too Expensive (redundant)
+- Distant Thunders
 
 ### Changes
 - Configured Loot Journal

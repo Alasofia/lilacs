@@ -732,11 +732,6 @@ hash = "adbbccf377ab44c2264bee2c26dbd485effdaf3998289a331cfa87c2581eaedf"
 metafile = true
 
 [[files]]
-file = "mods/distant-thunders.pw.toml"
-hash = "b4a7f207dfd8385b5d05622b4a70b339a755aef43200d68cb116d2421d560132"
-metafile = true
-
-[[files]]
 file = "mods/distraction-free-recipes.pw.toml"
 hash = "ba31e574534e4feb359ad81f938374ba1a843fb4b5f6ffd562ae2758451cabcc"
 metafile = true
