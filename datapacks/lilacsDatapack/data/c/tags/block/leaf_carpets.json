@@ -2,6 +2,9 @@
   "replace": true,
   "values": [
     "everycomp:q/minecraft/pale_oak_leaf_carpet",
+    "everycomp:q/minecraft/orange_poplar_leaf_carpet",
+    "everycomp:q/minecraft/red_poplar_leaf_carpet",
+    "everycomp:q/minecraft/yellow_poplar_leaf_carpet",
     "quark:oak_leaf_carpet",
     "quark:spruce_leaf_carpet",
     "quark:birch_leaf_carpet",

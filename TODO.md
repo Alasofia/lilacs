@@ -24,7 +24,9 @@
 - advancements for removed supplementaries items
 - foxhounds?
 - disable paper ponder 
-
+- Tumbleweeds
+- Cinderscapes
+- Spawn Animations?
 
 ### Custom Content
 - Quivers
