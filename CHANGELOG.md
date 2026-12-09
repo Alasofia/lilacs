@@ -3,6 +3,23 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog,
 and this project adheres to Semantic Versioning.
 
+## Unreleased
+### Added
+- F3-Backport
+- Mixed Litter
+- Hearths
+- Highlight
+- Get Over It
+
+
+
+### Removed
+- BetterF3
+
+### Changes
+
+
+
 ## [0.7.1-beta] - December 5th 2026
 ### Added
 - [Disconnect Packet Fix](https://modrinth.com/mod/disconnect-packet-fix)
