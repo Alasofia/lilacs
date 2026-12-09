@@ -2,14 +2,16 @@
 ### Additions
 - Reliable Requiem
     - keepinventory but only for hotbar+armor+trinkets (reliable requiem config)
-- ViewBoard (0.8)
+- ViewBoard or equivalent
 
 ### Changes
+- Replace Yung's Mods
+- Add Blahaj to Offgrid datapack configs
 - hide field guide notes from emi
 - fix overlapping recipes
     - ***quark stool***
     - mostly comes from clutternomore apparently
-- Review all Supplementaries, Quark, and Amendments features
+- Review all ~~Supplementaries,~~ Quark~~, and Amendments~~ features
 - double (triple) check quark anti overlap features
 - make streams reflowing blocks not count as valid path
 - Fix LambLanterns
@@ -21,14 +23,15 @@
 
 
 ### Removals
-- advancements for removed supplementaries items
-- foxhounds?
+- modulation chain staff
+- foxhounds and shibas
 - disable paper ponder 
 - Tumbleweeds
 - Cinderscapes
 - Spawn Animations?
 
 ### Custom Content
+- Vertical Planks to Clutter No More
 - Quivers
     
 - Ponders
@@ -36,8 +39,7 @@
     - Nether Portal
 
 - Travelers Titles
-    - Cinderscapes
-        - Luminous Groves (a couple others)
+
     
 - field guide
     - hybrid beta / cascades biome localization & icons
@@ -49,29 +51,11 @@
         - scorched trees
             - problematic because no leaves
         
-- potion rework:
-    - add recipes for amendments cauldrons and custom potions
-    - remove lingering potions
-    - replace lingering potions with splash potions in crafting
-    
+- potion rework
 - Recipes
     - Wart blocks + glowstone dust = shroomlight
-    
-- Custom Spawn Egg Textures
-    - Guard Villagers
-    - It Takes a Pillage
-    - Quark
-    
-    
 - Item Descriptions
-    - Quark
-        - Tweaks
-            - Poison Potato Usage
-            - Map Washing
-            -
 
-            
-            
 ### Misc
 - Cinderscapes & HT Tree Chop fix
 - pale garden not spawning?

@@ -1,0 +1,13 @@
+name = "F3-Backport"
+filename = "f3backport-neoforge-1.21.1-1.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/E58gePKK/versions/aTOp0DuG/f3backport-neoforge-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "b7d3c1ddb40bbbeb387d52bb8f60bca056c250645134ab95332ee037117bc183453de5fa6623a618dcef63592b908fe6fdbc0cc94b0e16b71fdd3dd7376261a2"
+
+[update]
+[update.modrinth]
+mod-id = "E58gePKK"
+version = "aTOp0DuG"

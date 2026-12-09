@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".CHANGELOG.md.kate-swp"
+hash = "f696169e9cf60957cd0a1645ac31a0a842f92e10a3e7d74d17a76b61e4aafbc7"
+
+[[files]]
 file = "LICENSE"
 hash = "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
 
@@ -15,10 +19,6 @@ hash = "fae0ac7b88a2b0bd89c1da26414a3c25797610b2c6cc768733664c0b65869666"
 [[files]]
 file = "config/modpack_defaults/config/bcc-common.toml"
 hash = "4765afbab853ea9af405997625e67aac80dbc143a94419b3ed36fcc668f2eff3"
-
-[[files]]
-file = "config/modpack_defaults/config/betterf3.toml"
-hash = "f1c1dd54a20b9c51b236b7e0da67255c5a18a3c43b55ca6bdbf027277999a7ae"
 
 [[files]]
 file = "config/modpack_defaults/config/betterworldloadingnf21.json"
@@ -373,12 +373,8 @@ file = "datapacks/lilacsDatapack/data/blooming_biosphere/worldgen/configured_fea
 hash = "60cf4981aff5e7fff6a1e99e40ffb7a37758bad32fd5ef570e743c3e0f03f365"
 
 [[files]]
-file = "datapacks/lilacsDatapack/data/c/tags/block/fence_gates.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
 file = "datapacks/lilacsDatapack/data/c/tags/block/leaf_carpets.json"
-hash = "f486cd080d08e770794ba2dd4c33e0331c3223a7c24d0ceed77fb8ab65a9864e"
+hash = "cd1863b3641bead3ef090fb488fd7138f039602093de844a5aae708b954b666d"
 
 [[files]]
 file = "datapacks/lilacsDatapack/data/c/tags/item/horse_armor.json"
@@ -393,6 +389,10 @@ file = "datapacks/lilacsDatapack/data/chalk/tags/item/chalk.json"
 hash = "feb80a9f7aa775a179a15815ad2ee43148c23e7f31f06970ba447a5c4cebbc58"
 
 [[files]]
+file = "datapacks/lilacsDatapack/data/coolrain/tags/block/foliage_rain_blocks.json"
+hash = "4eee7e69d4c6ac665a3cadbe736933008dfe63b1f35f593251b18cf6b795d847"
+
+[[files]]
 file = "datapacks/lilacsDatapack/data/curios/tags/item/hands.json"
 hash = "92a71391f0fdc53ef735be78b0860888c0ce83279383c5886537e0be96b3375a"
 
@@ -405,8 +405,28 @@ file = "datapacks/lilacsDatapack/data/fieldguide/tags/block/plants.json"
 hash = "0846dbafb7268c471c5b7d8fec6459579a59ecf9a5184023b40b42a4706f3faf"
 
 [[files]]
+file = "datapacks/lilacsDatapack/data/just_blahaj/tags/block/haj.json"
+hash = "1c94b05ccd0253f7cad3086857eb5c3733bab174fad9fa73f240ca24cdf8d551"
+
+[[files]]
 file = "datapacks/lilacsDatapack/data/map_atlases/curios/entities/player.json"
 hash = "5a671fdde135b167c101792c3c4914b65f73140a402607777dfb5a25b63cbc45"
+
+[[files]]
+file = "datapacks/lilacsDatapack/data/minecraft/tags/block/bars.json"
+hash = "b5334049048ef0d9f32dc3947c723db7088ed1a070a52f726ab068a5cdedee2e"
+
+[[files]]
+file = "datapacks/lilacsDatapack/data/offgrid/tags/block/can_blocklog.json"
+hash = "58fa231477845a20361fef7d689fc1e1632818e493c37aa01dc7c51c28ec7ae1"
+
+[[files]]
+file = "datapacks/lilacsDatapack/data/offgrid/tags/block/can_overlay.json"
+hash = "0ec778819ce1a95ae06a47cf2bb497df3f6bfc71b37fd967ce6eb353a72043df"
+
+[[files]]
+file = "datapacks/lilacsDatapack/data/offgrid/tags/block/layers.json"
+hash = "ab1497e52308387c798672be973e3057f3d4a4b1e75ff79a822c767d45d9fa4d"
 
 [[files]]
 file = "datapacks/lilacsDatapack/data/trinkets/entities/map_atlases.json"
@@ -426,7 +446,7 @@ hash = "31f8237ddb33cd7d42dfc1f3581c3f735f7f353a5fe4ae3ef66881fd83914042"
 
 [[files]]
 file = "datapacks/lilacsDatapack/pack.png"
-hash = "667b9c0fbebd7a2486400150e908472a44986b9bba88426a1ac44e14c293d52a"
+hash = "5f50f40c508315994a410a65e042b5aeae136aa3292faa740937efcccbab2e83"
 
 [[files]]
 file = "icon.png"
@@ -508,6 +528,11 @@ hash = "9ea6af6ac310ad8adb01dd1db05c0357b6192f0455c186f8d8d7b19fbc839bfe"
 metafile = true
 
 [[files]]
+file = "mods/bedspreads.pw.toml"
+hash = "7057d5d342a6fffba43bf3452f0f47f919f9e363c868f72787a8e3d770fdbfde"
+metafile = true
+
+[[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "032c0fdf060bc62e1fd72dd4bfaa1b285e316fbc6dc69eb7e04b29f40dc7464c"
 metafile = true
@@ -535,11 +560,6 @@ metafile = true
 [[files]]
 file = "mods/better-world-loading.pw.toml"
 hash = "510b58d0e1e6386d2b396288db5cec354038f9e85769b77dd96df56e656b63e6"
-metafile = true
-
-[[files]]
-file = "mods/betterf3.pw.toml"
-hash = "fa500d5f166adb739f5803d980ee1e0030d5860c8574c1ad88f027193145cb84"
 metafile = true
 
 [[files]]
@@ -602,6 +622,11 @@ file = "mods/catalogue-neoforge-1.21.1-1.11.2.jar"
 hash = "b3c958772c61354fccf04b52264f2e398c8bf9a28d192d675bf82359b647ef43"
 
 [[files]]
+file = "mods/catalogue.pw.toml"
+hash = "98db626859ef290e5f7be9084d9f8a4b93ef441a8762ff08cebcf36308b36225"
+metafile = true
+
+[[files]]
 file = "mods/chalk-mod.pw.toml"
 hash = "8f5ec691cc1de737126b4b205895517187d3e73473025546096c9c8eeded5687"
 metafile = true
@@ -624,11 +649,6 @@ metafile = true
 [[files]]
 file = "mods/chunky.pw.toml"
 hash = "fd923f77a85d87a52e78076d8a6ebe1ae5eeee5af132b960f52b47715c414ed9"
-metafile = true
-
-[[files]]
-file = "mods/cinderscapes.pw.toml"
-hash = "321c4abcd473d10010e38df8070db5040425ba9df7bd712356ab5a3b49ce1ba6"
 metafile = true
 
 [[files]]
@@ -797,6 +817,11 @@ hash = "b80f7bf3091ff048141a43650f6fc38050fe079ba19e3e41d388d145c99bd00b"
 metafile = true
 
 [[files]]
+file = "mods/f3-backport.pw.toml"
+hash = "8da5f16691b0329613081a69763250ffd8a2822423b5333396bae5f030cad0eb"
+metafile = true
+
+[[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
 hash = "f48151f8a984a7695a49e26b67f7b3d3bfbfcc6e8418ace1bc94f799e80828ce"
 metafile = true
@@ -882,13 +907,28 @@ hash = "ff7701913c636ccc11b7e8735da2f249da3def350a5227a8243baf6a1ad22fdc"
 metafile = true
 
 [[files]]
+file = "mods/get-over-it.pw.toml"
+hash = "814316999c5f638f73a60ca29c7fa16a33da7e272bdf41a90c1b7f0011d51c06"
+metafile = true
+
+[[files]]
 file = "mods/guard-villagers.pw.toml"
 hash = "1a93b496f9b8fc80e9022cb556ab67601a19a11c67112be47b7af1f8b598d19c"
 metafile = true
 
 [[files]]
+file = "mods/hearths.pw.toml"
+hash = "40b201d2061f1a0df66401984c5242a8786f24f775f9f15991a280c2a80dc715"
+metafile = true
+
+[[files]]
 file = "mods/helpful-armorers.pw.toml"
 hash = "1bb5f61aaa4357e2d6a04f4e8ee2af33da12d8f7eea08ae3c8c884fb98ee11c0"
+metafile = true
+
+[[files]]
+file = "mods/highlight.pw.toml"
+hash = "554fc5e8aba13353c9b9d4ff066ec6aaf1bd559550633ef4ace120541cada94b"
 metafile = true
 
 [[files]]
@@ -1002,6 +1042,11 @@ hash = "0222b5601c14048c74c32e27ce5cb550399ec69ce859ab9fab3552d588f39a05"
 metafile = true
 
 [[files]]
+file = "mods/let-fish-love-reborn.pw.toml"
+hash = "3b84a16e494841d20dcd08949759d922535e725228e12dc5664816765c834132"
+metafile = true
+
+[[files]]
 file = "mods/letfishlove-1.1.1-mc1.21.1-neoforge.jar"
 hash = "0fe2e849672ab4e060828b5dc7c80dca0d3e28abd8fd401bab7779305560f66c"
 
@@ -1050,6 +1095,11 @@ file = "mods/menulogue-fabric-1.21.1-1.0.6.jar"
 hash = "a029cde59469e8d71f0accd728c82aae7adadd4cc83039d6fcc258c5c6cbaf4f"
 
 [[files]]
+file = "mods/menulogue.pw.toml"
+hash = "0dc4e4580a0953ef67855dcf1c7a1ca2f88d20bd3091ef9200ee798f9c9fd605"
+metafile = true
+
+[[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "f7029e46f521204747e817f5c1cd9ed506b150b01d39f58d9267196724d12ba9"
 metafile = true
@@ -1057,6 +1107,11 @@ metafile = true
 [[files]]
 file = "mods/minecraft-cursor.pw.toml"
 hash = "db58e6460de497f066fc411acaf1b451a3e3929f5f60e1f7964234b5c3e565be"
+metafile = true
+
+[[files]]
+file = "mods/mixed-litter.pw.toml"
+hash = "eb2fef2c937a50448d939ff266fe7d0d5860bc1faecf13bf4c74fd66c91a2fad"
 metafile = true
 
 [[files]]
