@@ -11,13 +11,13 @@ and this project adheres to Semantic Versioning.
 - Highlight
 - Get Over It
 
-
-
 ### Removed
 - BetterF3
+- Tumbleweeds
+- TealLib (what the fuck is this)
 
 ### Changes
-
+- Fixed tags for datapacks and 
 
 
 ## [0.7.1-beta] - December 5th 2026

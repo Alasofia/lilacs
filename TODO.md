@@ -26,7 +26,6 @@
 - modulation chain staff
 - foxhounds and shibas
 - disable paper ponder 
-- Tumbleweeds
 - Cinderscapes
 - Spawn Animations?
 
@@ -36,11 +35,7 @@
     
 - Ponders
     - Via Romana
-    - Nether Portal
-
-- Travelers Titles
-
-    
+    - Nether Portal   
 - field guide
     - hybrid beta / cascades biome localization & icons
     - quark
